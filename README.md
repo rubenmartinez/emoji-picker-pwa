@@ -6,6 +6,14 @@ A fast, offline emoji picker with **Spanish and English** keywords. It's a stati
 - Clicking an emoji, or pressing **Enter** on it, copies it to the clipboard and puts the cursor back in the search box.
 - After it has loaded once, it works offline.
 
+## Why I built it
+
+For years, searching for emojis in KDE Plasma on X11 was painfully slow for me, and the picker only searched in one language. In December 2026, I decided to publish a quick picker that searches in both Spanish and English.
+
+## Install from GitHub Pages
+
+Emoji Picker is published at [rubenmartinez.github.io/emoji-picker-pwa](https://rubenmartinez.github.io/emoji-picker-pwa/). Open that page in any browser that supports installing progressive web apps (PWAs), then use the browser’s install option. Once the app has cached its files, it works offline and needs no local server.
+
 ## Keyboard
 
 | Key | Action |
@@ -101,9 +109,15 @@ The project files:
 - **Skin tones:** skin-tone variants are skipped on purpose (`SKIN_TONES` in the script) to keep the grid compact.
 - **Another language:** add it to `LANGS`, then extend the row format in `build_rows()` and the UI in `src/app.js`.
 
-## Deploying (GitHub Pages)
+## Recommended deployment with GitHub Pages
 
-Settings → Pages → *Deploy from a branch* → `main` / root. All paths are relative, so it works under `https://<user>.github.io/<repo>/`.
+1. Push the project to the `main` branch of your GitHub repository.
+2. Open the repository’s **Settings → Pages**. For this project, use [emoji-picker-pwa’s Pages settings](https://github.com/rubenmartinez/emoji-picker-pwa/settings/pages).
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Under **Branch**, select **main** and **/(root)**, then click **Save**.
+5. Once deployment finishes, open the URL shown in **Settings → Pages** to verify the app loads.
+
+GitHub Pages automatically redeploys after pushes to `main`. The app uses relative paths, so it works at the repository’s Pages URL without a custom build step. [GitHub Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## License
 
