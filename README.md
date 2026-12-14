@@ -2,6 +2,10 @@
 
 A fast, offline emoji picker with **Spanish and English** keywords. It's a static web app (a PWA) with no server, no dependencies and no tracking. Install it as an app and launch it with a keyboard shortcut.
 
+| On launch | Search for `cat` |
+| --- | --- |
+| <img src="screenshots/initial.png" width="480" height="480" alt="Emoji Picker on launch, with the search field and the Smileys and Emotion grid"> | <img src="screenshots/cat-search.png" width="480" height="480" alt="Emoji Picker showing search results for cat"> |
+
 - Start typing right away. Search begins at 3 characters and ignores accents: `corazon` finds ❤️, `gato` and `cat` both find 🐱.
 - Clicking an emoji, or pressing **Enter** on it, copies it to the clipboard and puts the cursor back in the search box.
 - After it has loaded once, it works offline.
