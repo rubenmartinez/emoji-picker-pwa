@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emoji Picker</title>
+  <meta name="description" content="Fast emoji picker with Spanish and English keywords. Works offline.">
+  <meta name="theme-color" content="#f6c945">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="src/styles.css">
+  <link rel="modulepreload" href="src/search.js">
+  <link rel="preload" href="data/emojis.json" as="fetch" crossorigin>
+</head>
+<body>
+  <header>
+    <input id="q" type="search" autofocus autocomplete="off" spellcheck="false" aria-controls="results">
+  </header>
+  <main id="results" aria-live="polite"></main>
+  <footer><span id="status"></span><span id="hint"></span></footer>
+  <div id="toast" role="status" hidden></div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
